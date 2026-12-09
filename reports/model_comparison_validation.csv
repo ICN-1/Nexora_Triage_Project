@@ -1,0 +1,9 @@
+,accuracy,f1_macro,balanced_accuracy,recall_Low,recall_Moderate,recall_High,recall_Critical,under_triage_rate,severe_under_triage_rate
+Logistic Regression + weights,0.683,0.671,0.698,0.827,0.562,0.578,0.825,0.147,0.139
+XGBoost + weights,0.691,0.687,0.702,0.829,0.584,0.586,0.809,0.166,0.181
+Decision Tree + weights,0.606,0.587,0.613,0.858,0.431,0.414,0.747,0.233,0.273
+Random Forest + weights,0.684,0.68,0.682,0.823,0.584,0.596,0.727,0.18,0.209
+XGBoost,0.701,0.695,0.688,0.837,0.607,0.641,0.665,0.185,0.199
+Logistic Regression,0.698,0.69,0.684,0.844,0.591,0.643,0.66,0.184,0.193
+Random Forest,0.698,0.69,0.674,0.841,0.607,0.645,0.603,0.198,0.222
+Decision Tree,0.635,0.618,0.594,0.781,0.608,0.512,0.474,0.244,0.329

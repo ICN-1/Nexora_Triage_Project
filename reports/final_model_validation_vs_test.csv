@@ -1,0 +1,14 @@
+,validation,test,difference
+accuracy,0.667,0.662,-0.005
+precision_macro,0.646,0.643,-0.003
+recall_macro,0.691,0.69,-0.001
+f1_macro,0.658,0.658,0.0
+f1_weighted,0.66,0.656,-0.004
+balanced_accuracy,0.691,0.69,-0.001
+recall_Low,0.825,0.8,-0.025
+recall_Moderate,0.461,0.475,0.014
+recall_High,0.653,0.644,-0.009
+recall_Critical,0.825,0.84,0.015
+under_triage_rate,0.13,0.126,-0.004
+severe_under_triage_rate,0.086,0.104,0.018
+over_triage_rate,0.202,0.212,0.01

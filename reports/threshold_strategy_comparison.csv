@@ -1,0 +1,15 @@
+,accuracy,f1_macro,balanced_accuracy,recall_Low,recall_Moderate,recall_High,recall_Critical,under_triage_rate,severe_under_triage_rate,over_triage_rate
+Logistic Regression | argmax,0.682,0.671,0.698,0.825,0.56,0.58,0.825,0.148,0.14,0.17
+Logistic Regression | High+ prob >= 0.35,0.667,0.658,0.691,0.825,0.461,0.653,0.825,0.13,0.086,0.202
+Logistic Regression | High+ prob >= 0.4,0.673,0.664,0.694,0.825,0.496,0.631,0.825,0.136,0.104,0.191
+Logistic Regression | High+ prob >= 0.45,0.678,0.668,0.696,0.825,0.528,0.606,0.825,0.141,0.121,0.181
+Logistic Regression | High+ prob >= 0.5,0.681,0.67,0.697,0.825,0.553,0.584,0.825,0.147,0.137,0.173
+Logistic Regression | Critical prob >= 0.3,0.66,0.638,0.688,0.825,0.56,0.447,0.918,0.139,0.14,0.201
+Logistic Regression | Critical prob >= 0.4,0.673,0.659,0.696,0.825,0.56,0.518,0.881,0.142,0.14,0.184
+XGBoost | argmax,0.68,0.671,0.692,0.841,0.557,0.551,0.82,0.167,0.183,0.153
+XGBoost | High+ prob >= 0.35,0.675,0.667,0.696,0.841,0.469,0.653,0.82,0.144,0.107,0.182
+XGBoost | High+ prob >= 0.4,0.681,0.673,0.699,0.841,0.507,0.627,0.82,0.15,0.127,0.169
+XGBoost | High+ prob >= 0.45,0.685,0.677,0.7,0.841,0.537,0.602,0.82,0.156,0.145,0.159
+XGBoost | High+ prob >= 0.5,0.682,0.673,0.694,0.841,0.557,0.559,0.82,0.165,0.177,0.153
+XGBoost | Critical prob >= 0.3,0.658,0.635,0.684,0.841,0.557,0.414,0.923,0.158,0.183,0.184
+XGBoost | Critical prob >= 0.4,0.673,0.66,0.693,0.841,0.557,0.498,0.876,0.162,0.183,0.165

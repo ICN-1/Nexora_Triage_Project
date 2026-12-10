@@ -1,1 +1,4 @@
 data/*.csv
+mlruns/
+mlflow.db
+models/

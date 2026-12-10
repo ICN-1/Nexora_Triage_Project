@@ -1,0 +1,39 @@
+{
+  "registered_model": "Nexora_Care_Triage_Model",
+  "version": 1,
+  "alias": "champion",
+  "experiment": "Nexora_Care_Triage_Prioritization",
+  "run_id": "70d98f7b67a2402f829b88c4d1ac4fba",
+  "model": "Logistic Regression (C=3, class_weight=balanced)",
+  "decision_rule": "raise to High if P(High)+P(Critical) >= 0.35",
+  "validation_metrics": {
+    "accuracy": 0.667,
+    "precision_macro": 0.646,
+    "recall_macro": 0.691,
+    "f1_macro": 0.658,
+    "f1_weighted": 0.66,
+    "balanced_accuracy": 0.691,
+    "recall_Low": 0.825,
+    "recall_Moderate": 0.461,
+    "recall_High": 0.653,
+    "recall_Critical": 0.825,
+    "under_triage_rate": 0.13,
+    "severe_under_triage_rate": 0.086,
+    "over_triage_rate": 0.202
+  },
+  "test_metrics": {
+    "accuracy": 0.662,
+    "precision_macro": 0.643,
+    "recall_macro": 0.69,
+    "f1_macro": 0.658,
+    "f1_weighted": 0.656,
+    "balanced_accuracy": 0.69,
+    "recall_Low": 0.8,
+    "recall_Moderate": 0.475,
+    "recall_High": 0.644,
+    "recall_Critical": 0.84,
+    "under_triage_rate": 0.126,
+    "severe_under_triage_rate": 0.104,
+    "over_triage_rate": 0.212
+  }
+}
